@@ -1,0 +1,30 @@
+# Composer dependencies (install with: composer install)
+/vendor/
+
+# Uploaded files (user content — not tracked)
+/uploads/logos/
+/uploads/signatures/
+/uploads/pdfs/
+/uploads/emails/
+
+# Environment / sensitive config
+*.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# PHP error logs
+error_log
+*.log
+
+# Temporary / test scratch files
+scratch/
